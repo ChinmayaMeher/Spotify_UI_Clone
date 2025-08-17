@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spotify</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="icon" href="images/spotify_logo.png" />
+    <title>spotify - Web Player: Music for everyone</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Times New Roman:wght@300;400;500;600;700&display=swap"
+    />
+  </head>
+  <body>
+    <div class="navbar">
+      <div class="logo">
+        <img src="images/spotify_logo.png" alt="spotify logo" />
+      </div>
+      <div class="home">
+        <div class="home-logo">
+          <i class="fa-solid fa-house"></i>
+          <a href="#"></a>
+        </div>
+      </div>
+      <div class="search-bar">
+        <div class="search-logo">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <a href="#"></a>
+        </div>
+        What do you want to play ?
+        <div class="buttom">
+          <button class="ctrl">Ctrl</button>
+          <button class="k">K</button>
+        </div>
+      </div>
+      <div class="download">
+        <div id="pre">
+          <a href="#">Premium</a>
+        </div>
+        <div id="sup">
+          <a href="#"> Support</a>
+        </div>
+        <div id="dow"><a href="#">Download</a></div>
+      </div>
+      <div class="login_area">
+        <div id="ins">
+          <a href="#">Install</a>
+        </div>
+        <div id="sign">
+          <a href="#">Sign up</a>
+        </div>
+        <a
+          href="https://accounts.spotify.com/en/login?continue=https%3A%2F%2Fopen.spotify.com%2F"
+        >
+          <div id="log">
+            <button class="login">Login</button>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <div class="sidebar">
+      <div class="library">
+        <div class="option">
+          <img src="images/library_icon.png" alt="library icon" />
+          <a href="#">Your Library</a>
+        </div>
+        <button class="create">
+          Create
+          <i class="fa-solid fa-plus"></i>
+        </button>
+      </div>
+      <div class="lib-box">
+        <div class="box_1">
+          <p class="box-p1">Create Your first playlist</p>
+          <p class="box-p2">It's easy, we'll help you</p>
+          <br />
+          <botton id="badge_1">Create playlist </botton>
+        </div>
+        <div class="box_2">
+          <p class="box-p3">Let's find some podcasts to follow</p>
+          <p class="box-p4">We'll keep you update on new episodes</p>
+          <botton id="badge_2">Brouse podcasts</botton>
+        </div>
+      </div>
+      <div class="artists">
+        <p id="a-123">Artists</p>
+        <a href="https://open.spotify.com/artist/471eIy3WY5oYGVOmBOSjyp">
+          <div id="list-of-artists">
+            <img src="images/archana_216.jpg" alt="archana padhi" />
+            <div id="set">
+              <p id="name">Dr. Archana Padhi</p>
+              <span id="types">Sambalpuri Artist</span>
+            </div>
+          </div>
+        </a>
+        <a href="https://open.spotify.com/artist/0PUZ0hIsUvZ3tO4YMY1yCd">
+          <div id="list-of-artists">
+            <img src="images/mantu_008.jpeg" alt="mantu churia" />
+            <div id="set">
+              <p id="name">Mantu Chhuria</p>
+              <span id="types">Sambalpuri Artist</span>
+            </div>
+          </div>
+        </a>
+        <a href="https://open.spotify.com/artist/7M5kQHU3UfMXysTCwzm7i5">
+          <div id="list-of-artists">
+            <img src="images/uma_006.jpeg" alt="uma barik" />
+            <div id="set">
+              <p id="name">Umakant Barik</p>
+              <span id="types">Sambalpuri Artist</span>
+            </div>
+          </div>
+        </a>
+        <a href="https://open.spotify.com/track/4n2jYVJW9KZrxVNJUtLPWY">
+          <div id="list-of-artists">
+            <img src="images/ruku-suna_007.jpeg" alt="ruku suna" />
+            <div id="set">
+              <p id="name">Ruku Sona</p>
+              <span id="types">Sambalpuri Artist</span>
+            </div>
+          </div>
+        </a>
+        <a href="https://open.spotify.com/artist/1tqysapcCh1lWEAc9dIFpa">
+          <div id="list-of-artists">
+            <img src="images/jubin_010.webp" alt="jubin nautial" />
+            <div id="set">
+              <p id="name">Jubin Nautiyal</p>
+              <span id="types">Hindi Artist</span>
+            </div>
+          </div>
+        </a>
+        <a href="https://open.spotify.com/artist/2FKWNmZWDBZR4dE5KX4plR">
+          <div id="list-of-artists">
+            <img src="images/diljit_001.jpeg" alt="diljit singh" />
+            <div id="set">
+              <p id="name">Diljit Dosanjh</p>
+              <span id="types">Panjabi Artist</span>
+            </div>
+          </div>
+        </a>
+        <a href="https://open.spotify.com/artist/4YRxDV8wJFPHPTeXepOstw">
+          <div id="list-of-artists">
+            <img src="images/arjit_213.jpeg" alt="argit singh" />
+            <div id="set">
+              <p id="name">Arijit Singh</p>
+              <span id="types">Hindi Artist</span>
+            </div>
+          </div>
+        </a>
+        <a href="https://open.spotify.com/artist/5rQoBDKFnd1n6BkdbgVaRL">
+          <div id="list-of-artists">
+            <img src="images/guru_003.jpeg" alt="guru r" />
+            <div id="set">
+              <p id="name">Guru Randhawa</p>
+              <span id="types">Hindi Artist</span>
+            </div>
+          </div>
+        </a>
+        <a href="https://open.spotify.com/artist/4PULA4EFzYTrxYvOVlwpiQ">
+          <div id="list-of-artists">
+            <img src="images/siddhu_002.jpeg" alt="siddhu mossewala" />
+            <div id="set">
+              <p id="name">Sidhu Moose Wala</p>
+              <span id="types">Panjabi Artist</span>
+            </div>
+          </div>
+        </a>
+        <a href="https://open.spotify.com/artist/3mpgtUc7wYBNjr04gEiQ4u">
+          <div id="list-of-artists">
+            <img src="images/singer_212.jpeg" alt="jubeen " />
+            <div id="set">
+              <p id="name">Zubeen Garg</p>
+              <span id="types">Hindi Artist</span>
+            </div>
+          </div>
+        </a>
+        <a href="https://open.spotify.com/artist/1dVygo6tRFXC8CSWURQJq2">
+          <div id="list-of-artists">
+            <img src="images/sonu_009.jpg" alt=" sonu nigam" />
+            <div id="set">
+              <p id="name">Sonu Nigam</p>
+              <span id="types">Hindi Artist</span>
+            </div>
+          </div>
+        </a>
+        <a href="https://open.spotify.com/artist/61JrslREXq98hurYL2hYoc">
+          <div id="list-of-artists">
+            <img src="images/lata_004.jpeg" alt="lata mangeskar" />
+            <div id="set">
+              <p id="name">Lata Mangeshkar</p>
+              <span id="types">Hindi Artist</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <div class="main_content">
+      <div id="small-nav" style="opacity: 1">
+        <div class="music">
+          <span id="all">All</span>
+          <span id="music">Music</span>
+          <span id="podcasts">Podcasts</span>
+        </div>
+      </div>
+      <section class="main">
+        <div class="top-song-content">
+          <div class="top-famous-song">
+            <p id="trending-song">Trending Songs</p>
+            <div class="line-1">
+              <a
+                href="https://open.spotify.com/search/diljit%20all%20songs/tracks"
+              >
+                <div id="prominent">
+                  <img src="images/diljit_001.jpeg" alt="001" />
+                  <div id="all-songs">
+                    <p id="name">Diljit Dosanjh</p>
+                    <span id="type">All songs</span>
+                  </div>
+                </div>
+              </a>
+              <a
+                href="https://open.spotify.com/search/Sidhu%20all%20songs/tracks"
+              >
+                <div id="prominent">
+                  <img src="images/siddhu_002.jpeg" alt="002" />
+                  <div id="all-songs">
+                    <p id="name">Sidhu's famous songs</p>
+                    <span id="type">All songs</span>
+                  </div>
+                </div>
+              </a>
+              <a
+                href="https://open.spotify.com/search/guru%20all%20songs/tracks"
+              >
+                <div id="prominent">
+                  <img src="images/guru_003.jpeg" alt="003" />
+                  <div id="all-songs">
+                    <p id="name">Guru's famous songs</p>
+                    <span id="type">All songs</span>
+                  </div>
+                </div>
+              </a>
+              <a
+                href="https://open.spotify.com/search/Lata'%20all%20songs/playlists"
+              >
+                <div id="prominent">
+                  <img src="images/lata_004.jpeg" alt="004" />
+                  <div id="all-songs">
+                    <p id="name">Lata's famous songs</p>
+                    <span id="type">All songs</span>
+                  </div>
+                </div>
+              </a>
+              <a href="https://open.spotify.com/track/1WiGoIW48cWcO5YCMpYKHW">
+                <div id="prominent">
+                  <img src="images/alta-makhi_005.jpeg" alt="004" />
+                  <div id="all-songs">
+                    <p id="name">famous sbp songs</p>
+                    <span id="type">All songs</span>
+                  </div>
+                </div>
+              </a>
+            </div>
+
+            <div class="line-2">
+              <a
+                href="https://open.spotify.com/playlist/37i9dQZF1DZ06evO4BBg4y"
+              >
+                <div id="prominent">
+                  <img src="images/uma_006.jpeg" alt="06" />
+                  <div id="all-songs">
+                    <p id="name">Uma's famous songs</p>
+                    <span id="type">All songs</span>
+                  </div>
+                </div>
+              </a>
+              <a href="https://open.spotify.com/search/ruku%20sona%20/tracks">
+                <div id="prominent">
+                  <img src="images/ruku-suna_007.jpeg" alt="007" />
+                  <div id="all-songs">
+                    <p id="name">Ruku's famous songs</p>
+                    <span id="type">All songs</span>
+                  </div>
+                </div>
+              </a>
+              <a
+                href="https://open.spotify.com/search/mantu%20churia%20/tracks"
+              >
+                <div id="prominent">
+                  <img src="images/mantu_008.jpeg" alt="008" />
+                  <div id="all-songs">
+                    <p id="name">Mantu's SBP songs</p>
+                    <span id="type">All songs</span>
+                  </div>
+                </div>
+              </a>
+              <a href="https://open.spotify.com/search/sonu%20nigam/tracks">
+                <div id="prominent">
+                  <img src="images/sonu_009.jpg" alt="009" />
+                  <div id="all-songs">
+                    <p id="name">Sonu's famous songs</p>
+                    <span id="type">All songs</span>
+                  </div>
+                </div>
+              </a>
+              <a href="https://open.spotify.com/search/jubin/tracks">
+                <div id="prominent">
+                  <img src="images/jubin_010.webp" alt="010" />
+
+                  <div id="all-songs">
+                    <p id="name">Jubin's famous songs</p>
+                    <span id="type">All songs</span>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div class="recent">
+            <p id="now">Recently Visited</p>
+            <div id="visit">
+              <img src="images/alta-makhi_005.jpeg" alt="alta makhi" />
+              <img src="images/mantu_008.jpeg" alt="mantu churia" />
+            </div>
+          </div>
+        </div>
+        <div id="cards">
+          <div class="h1">
+            <div class="card_1_h1">
+              <span id="featured-charts">Featured Charts</span>
+              <span id="show-all">Show all</span>
+            </div>
+            <div class="first-line-cards">
+              <div id="cards-1">
+                <a
+                  href="https://open.spotify.com/playlist/37i9dQZEVXbMWDif5SCBJq"
+                >
+                  <div class="h1-cards">
+                    <img src="images/card_1.jpg" alt="card_1" />
+                    <p id="trending">
+                      Your weekly update of the most played tracks right now -
+                      India.
+                    </p>
+                  </div>
+                </a>
+                <a
+                  href="https://open.spotify.com/playlist/37i9dQZEVXbLZ52XmnySJg"
+                >
+                  <div class="h1-cards">
+                    <img src="images/card_2.jpg" alt="card_2" />
+                    <p id="trending">
+                      Your daily update of the most played tracks right now -
+                      Global
+                    </p>
+                  </div>
+                </a>
+                <a
+                  href="https://open.spotify.com/playlist/37i9dQZEVXbMDoHDwVN2tF"
+                >
+                  <div class="h1-cards">
+                    <img src="images/card_3.jpg" alt="card_3" />
+                    <p id="trending">
+                      Your daily update of the most viral tracks right now -
+                      India
+                    </p>
+                  </div>
+                </a>
+                <a
+                  href="https://open.spotify.com/playlist/37i9dQZEVXbK4NvPi6Sxit"
+                >
+                  <div class="h1-cards">
+                    <img src="images/card_4.jpg" alt="card_4" />
+                    <p id="trending">
+                      Your weekly update of the most played tracks right now -
+                      Global
+                    </p>
+                  </div>
+                </a>
+                <a
+                  href="https://open.spotify.com/playlist/37i9dQZEVXbNG2KDcFcKOF"
+                >
+                  <div class="h1-cards">
+                    <img src="images/card_5.jpg" alt="card_5" />
+                    <p id="trending">
+                      Your daily update of the most viral tracks right now -
+                      Global
+                    </p>
+                  </div>
+                </a>
+                <a
+                  href="https://open.spotify.com/playlist/37i9dQZEVXbLiRSasKsNU9"
+                >
+                  <div class="h1-cards">
+                    <img src="images/card_6.jpg" alt="card_6" />
+                    <p id="trending">
+                      Your daily update of the most viral tracks right now -
+                      Global
+                    </p>
+                  </div>
+                </a>
+                <a href="https://open.spotify.com/show/0ydyxy2HLi2Q2TAOHphrFa">
+                  <div class="h1-cards">
+                    <img src="images/card_11.jpeg" alt="card_7" />
+                    <span id="trending">vijay varadharaj</span>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="h2">
+            <div class="card_2_h2">
+              <span id="shows-to-try">Shows to try</span>
+              <span id="show-all-2">Show all</span>
+            </div>
+            <div class="second-line-cards">
+              <div id="cards-2">
+                <a
+                  href="https://open.spotify.com/artist/1tqysapcCh1lWEAc9dIFpa"
+                >
+                  <div class="h2-cards">
+                    <img src="images/Jubin_211.jpeg" alt="card_11" />
+                    <span id="singers">Jubin Nautiyal</span>
+                  </div>
+                </a>
+                <a
+                  href="https://open.spotify.com/playlist/1VzKOq14I0NyWV1bFOvUxv"
+                >
+                  <div class="h2-cards">
+                    <img src="images/shreya_214.jpeg" alt="card_12" />
+                    <span id="singers">Shreya Goshal</span>
+                  </div>
+                </a>
+                <a
+                  href="https://open.spotify.com/playlist/1ye8zzBOHvPWXg4GSu5Gtu"
+                >
+                  <div class="h2-cards">
+                    <img src="images/singer_212.jpeg" alt="card_13" />
+                    <span id="singers">Zubeen Garg</span>
+                  </div>
+                </a>
+                <a
+                  href="https://open.spotify.com/playlist/7qxn6GsFH77ghVtKzOnAYA"
+                >
+                  <div class="h2-cards">
+                    <img src="images/arjit_213.jpeg" alt="card_14" />
+                    <span id="singers">Arijit Singh</span>
+                  </div>
+                </a>
+                <a
+                  href="https://open.spotify.com/playlist/6etYMxJp4ySUwJOuuqYrv8"
+                >
+                  <div class="h2-cards">
+                    <img src="images/archana_216.jpg" alt="card_15" />
+                    <span id="singers">Archana Padhi</span>
+                  </div>
+                </a>
+                <a
+                  href="https://open.spotify.com/playlist/3OEhRbBbFtFT8GdMqGHFw7"
+                >
+                  <div class="h2-cards">
+                    <img src="images/sonu_215.jpeg" alt="card_15" />
+                    <span id="singers">Sonu Nigam</span>
+                  </div>
+                </a>
+                <a href="https://open.spotify.com/show/0A6kWKFEOFtp8fkrpnAJQB">
+                  <div class="h2-cards">
+                    <img src="images/card_19.jpeg" alt="card_15" />
+                    <span id="singers">Mahabharata</span>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="h3">
+          <div class="card_3_h3">
+            <span id="India-Best">India's Best</span>
+            <span id="show-all-3">Show all</span>
+          </div>
+          <div class="third-line-cards">
+            <div id="cards-3">
+              <a
+                href="https://open.spotify.com/playlist/37i9dQZF1DWXkMnNwaapIj"
+              >
+                <div class="h3-cards">
+                  <img src="images/card_21.jpeg" alt="card_1" />
+                  <span id="bollywood">
+                    Hottest tracks from your favourite I-Pop Icons. Cover- King
+                  </span>
+                </div>
+              </a>
+              <a
+                href="https://open.spotify.com/playlist/37i9dQZF1DWXtlo6ENS92N"
+              >
+                <div class="h3-cards">
+                  <img src="images/card_22.jpeg" alt="card_2" />
+                  <span id="bollywood">
+                    Bollywood Central, jab baje toh seedha dil ke centre mein
+                    lage 🫶🏼 Cover - Stree 2
+                  </span>
+                </div>
+              </a>
+              <a
+                href="https://open.spotify.com/playlist/37i9dQZF1DWTAtTdFMiJYK"
+              >
+                <div class="h3-cards">
+                  <img src="images/card_23.jpeg" alt="card_3" />
+                  <span id="bollywood">
+                    Most exciting artists from the Indian Indie scene. Cover:
+                    Bombay the Artist
+                  </span>
+                </div>
+              </a>
+              <a
+                href="https://open.spotify.com/playlist/37i9dQZF1DX9Krr8X2VTME"
+              >
+                <div class="h3-cards">
+                  <img src="images/card_24.jpeg" alt="card_4" />
+                  <span id="bollywood">
+                    India's Rap Scene. Cover- Seedhe Maut
+                  </span>
+                </div>
+              </a>
+              <a
+                href="https://open.spotify.com/playlist/37i9dQZF1DX1ct2TQrAvRf"
+              >
+                <div class="h3-cards">
+                  <img src="images/card_25.jpeg" alt="card_5" />
+                  <span id="bollywood">
+                    Biggest Haryanvi hits from the last 10 years. Cover: Raju
+                    Punjabi
+                  </span>
+                </div>
+              </a>
+              <a
+                href="https://open.spotify.com/playlist/37i9dQZF1DX5cZuAHLNjGz"
+              >
+                <div class="h3-cards">
+                  <img src="images/card_26.jpeg" alt="card_6" />
+                  <span id="bollywood">
+                    Ultimate 101 Punjabi Hits with Shubh
+                  </span>
+                </div>
+              </a>
+              <a
+                href="https://open.spotify.com/playlist/37i9dQZF1DX0TyiNWW7uUQ"
+              >
+                <div class="h3-cards">
+                  <img src="images/card_27.jpeg" alt="card_7" />
+                  <span id="bollywood">
+                    Finest collection of Tamil Music from the past 10 years
+                    Cover : Amaran
+                  </span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="cards"></div>
+      </section>
+      <footer>
+        <div class="footer-down">
+          <div class="foot-panel-1">
+            <ul>
+              <p>Company</p>
+
+              <span>About</span>
+              <br />
+              <span>Jobs</span>
+              <br />
+              <span>For the Record</span>
+            </ul>
+            <ul>
+              <p>Communities</p>
+              <span>For Artists</span
+              ><br />
+              <span>Developers</span
+              ><br />
+              <span>Advertising</span
+              ><br />
+              <span>Investors</span
+              ><br />
+              <span>Vendors</span>
+            </ul>
+            <ul>
+              <p>Useful Links</p>
+              <span>Supports</span
+              ><br />
+              <span>Free Mobile</span
+              ><br />
+              <span>app</span>
+            </ul>
+            <ul>
+              <p>Spotify Plans</p>
+              <span>Premium</span
+              ><br />
+              <span>Individual</span
+              ><br />
+              <span>Premium Duo</span
+              ><br />
+              <span>Premium Family</span
+              ><br />
+              <span>Premium Student</span
+              ><br />
+              <span>Spotify Free </span
+              ><br />
+            </ul>
+            <div class="social-media">
+              <div class="social-media_icon">
+                <i class="fa-brands fa-instagram"></i>
+              </div>
+              <div class="social-media_icon">
+                <i class="fa-brands fa-twitter"></i>
+              </div>
+              <div class="social-media_icon">
+                <i class="fa-brands fa-facebook"></i>
+              </div>
+            </div>
+          </div>
+          <hr />
+          <div class="foot-panel-2">
+            <div class="about">
+              <div id="terms">
+                <a href="#">Legal</a>
+                <a href="#">Safety & PrivacyCenter</a>
+                <a href="#">PrivacyPolicy</a>
+                <a href="#">Cookies</a>
+                <a href="#">AboutAds</a>
+                <a href="#">Accessibility</a>
+                <span id="ab">© 2025 Spotify AB</span>
+              </div>
+              <button class="globe">
+                <i class="fa-solid fa-globe"></i>
+                English
+              </button>
+            </div>
+          </div>
+        </div>
+      </footer>
+      <br />
+    </div>
+    <div class="music_player">
+      <div class="controller">
+        <div id="img-1"><img src="images/player_icon1.png" alt="1" /></div>
+        <div id="img-1">
+          <img src="images/player_icon2.png" alt="2" />
+        </div>
+        <div id="img-1">
+          <img src="images/player_icon3.png" alt="3" />
+        </div>
+        <div id="img-1">
+          <img src="images/player_icon4 .png" alt="4" />
+        </div>
+        <div id="img-1">
+          <img src="images/player_icon5.png" alt="5" />
+        </div>
+      </div>
+      <div class="playback-bar">
+        <span class="curr-time">00.00</span>
+        <input type="range" min="0" max="100" class="progress-bar" />
+        <span class="tot-time">3.33</span>
+      </div>
+      <div class="control"></div>
+    </div>
+  </body>
+</html>
